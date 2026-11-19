@@ -51,7 +51,8 @@ def estimate() -> None | float:
         return None
     if res < 0:
         res = float(0)
-        print("mileage beyond model range, price clamped to 0 ", file=sys.stderr)
+        print("mileage beyond model range, price clamped to 0 ",
+              file=sys.stderr)
     return res
 
 
