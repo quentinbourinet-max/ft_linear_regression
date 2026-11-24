@@ -1,1 +1,4 @@
 thetas.json
+.venv/
+__pycache__/
+plot.png
